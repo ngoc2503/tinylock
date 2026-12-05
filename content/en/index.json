@@ -1,6 +1,18 @@
 {
   "schemaVersion": 1,
   "articles": [
+    {
+      "id": "what-should-children-with-poor-weight-gain-eat",
+      "title": "What Should Children With Poor Weight Gain Eat? An Age-by-Age Nutrition Guide",
+      "file": "articles/what-should-children-with-poor-weight-gain-eat.md",
+      "version": 1,
+      "ageMinMonths": 0,
+      "ageMaxMonths": 144,
+      "createdAt": "2026-11-21",
+      "topics": ["hanh-vi","suc-khoe"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
       {
       "id": "how-to-help-children-stop-using-electronic-devices-on-their-own",
       "title": "How to Help Children Stop Using Electronic Devices on Their Own",
