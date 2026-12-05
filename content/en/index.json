@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "articles": [
     {
+      "id": "how-much-physical-activity-do-children-need-every-day",
+      "title": "How Much Physical Activity Do Children Need Every Day? An Age-by-Age Guide",
+      "file": "articles/how-much-physical-activity-do-children-need-every-day.md",
+      "version": 1,
+      "ageMinMonths": 0,
+      "ageMaxMonths": 144,
+      "createdAt": "2026-11-20",
+      "topics": ["hanh-vi","child-health"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
+    {
       "id": "how-to-help-children-stop-using-devices-on-their-own",
       "title": "How to Help Children Stop Using Phones and Tablets on Their Own: 8 Ways to Build Healthy Screen Habits",
       "file": "articles/how-to-help-children-stop-using-devices-on-their-own.md",
