@@ -1,6 +1,18 @@
 {
   "schemaVersion": 1,
   "articles": [
+     {
+      "id": "how-to-help-children-focus-while-studying",
+      "title": "Làm sao để trẻ tập trung khi học? 12 cách giúp trẻ cải thiện khả năng chú ý",
+      "file": "articles/how-to-help-children-focus-while-studying.md",
+      "version": 1,
+      "ageMinMonths": 0,
+      "ageMaxMonths": 144,
+      "createdAt": "2026-11-22",
+      "topics": ["hanh-vi","cham-soc-tre"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
     {
       "id": "what-should-children-with-poor-weight-gain-eat",
       "title": "Trẻ chậm tăng cân nên ăn gì? Hướng dẫn dinh dưỡng theo từng độ tuổi",
