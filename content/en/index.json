@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "articles": [
     {
+      "id": "how-to-help-children-focus-while-studying",
+      "title": "How to Help Children Focus While Studying: 12 Ways to Improve Attention",
+      "file": "articles/how-to-help-children-focus-while-studying.md",
+      "version": 1,
+      "ageMinMonths": 0,
+      "ageMaxMonths": 144,
+      "createdAt": "2026-11-22",
+      "topics": ["hanh-vi","cham-soc-tre"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
+    {
       "id": "what-should-children-with-poor-weight-gain-eat",
       "title": "What Should Children With Poor Weight Gain Eat? An Age-by-Age Nutrition Guide",
       "file": "articles/what-should-children-with-poor-weight-gain-eat.md",
