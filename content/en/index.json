@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "articles": [
     {
+      "id": "what-causes-red-rashes-in-children",
+      "title": "What Causes Red Rashes in Children? Common Conditions, Warning Signs, and Home Care",
+      "file": "articles/what-causes-red-rashes-in-children.md",
+      "version": 1,
+      "ageMinMonths": 0,
+      "ageMaxMonths": 144,
+      "createdAt": "2026-11-23",
+      "topics": ["hanh-vi","cham-soc-tre"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
+    {
       "id": "does-frequent-inattention-in-children-mean-adhd",
       "title": "Does Frequent Inattention in Children Mean ADHD? Understanding the Signs of ADHD in Children",
       "file": "articles/does-frequent-inattention-in-children-mean-adhd.md",
