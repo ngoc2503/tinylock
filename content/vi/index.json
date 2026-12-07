@@ -1,6 +1,18 @@
 {
   "schemaVersion": 1,
   "articles": [
+    {
+      "id": "does-frequent-inattention-in-children-mean-adhd",
+      "title": "Trẻ thường xuyên mất tập trung có phải tăng động không? Dấu hiệu nhận biết ADHD ở trẻ",
+      "file": "articles/does-frequent-inattention-in-children-mean-adhd.md",
+      "version": 1,
+      "ageMinMonths": 24,
+      "ageMaxMonths": 144,
+      "createdAt": "2026-11-22",
+      "topics": ["hanh-vi","cham-soc-tre"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
      {
       "id": "how-to-help-children-focus-while-studying",
       "title": "Làm sao để trẻ tập trung khi học? 12 cách giúp trẻ cải thiện khả năng chú ý",
