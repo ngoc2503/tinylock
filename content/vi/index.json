@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "articles": [
     {
+      "id": "what-causes-red-rashes-in-children",
+      "title": "Trẻ bị nổi mẩn đỏ là bệnh gì? Nguyên nhân, dấu hiệu nhận biết và cách xử lý",
+      "file": "articles/what-causes-red-rashes-in-children.md",
+      "version": 1,
+      "ageMinMonths": 0,
+      "ageMaxMonths": 144,
+      "createdAt": "2026-11-23",
+      "topics": ["hanh-vi","cham-soc-tre"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
+    {
       "id": "does-frequent-inattention-in-children-mean-adhd",
       "title": "Trẻ thường xuyên mất tập trung có phải tăng động không? Dấu hiệu nhận biết ADHD ở trẻ",
       "file": "articles/does-frequent-inattention-in-children-mean-adhd.md",
