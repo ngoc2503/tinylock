@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "articles": [
     {
+      "id": "does-frequent-inattention-in-children-mean-adhd",
+      "title": "Does Frequent Inattention in Children Mean ADHD? Understanding the Signs of ADHD in Children",
+      "file": "articles/does-frequent-inattention-in-children-mean-adhd.md",
+      "version": 1,
+      "ageMinMonths": 24,
+      "ageMaxMonths": 144,
+      "createdAt": "2026-11-22",
+      "topics": ["hanh-vi","cham-soc-tre"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
+    {
       "id": "how-to-help-children-focus-while-studying",
       "title": "How to Help Children Focus While Studying: 12 Ways to Improve Attention",
       "file": "articles/how-to-help-children-focus-while-studying.md",
