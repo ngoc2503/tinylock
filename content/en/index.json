@@ -1,6 +1,18 @@
 {
   "schemaVersion": 1,
   "articles": [
+     {
+      "id": "what-are-the-signs-of-nutrient-deficiency-in-children",
+      "title": "What Are the Signs of Nutrient Deficiency in Children? Symptoms, Causes, and Nutritional Support",
+      "file": "articles/what-are-the-signs-of-nutrient-deficiency-in-children.md",
+      "version": 1,
+      "ageMinMonths": 0,
+      "ageMaxMonths": 144,
+      "createdAt": "2026-11-24",
+      "topics": ["dinh-duong","cham-soc-tre"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
        {
       "id": "how-to-support-your-childs-immune-system",
       "title": "How to Support Your Child's Immune System: 12 Ways to Build Healthy Immune Function",
