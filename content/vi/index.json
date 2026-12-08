@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "articles": [
     {
+      "id": "how-to-support-your-childs-immune-system",
+      "title": "Làm thế nào để tăng sức đề kháng cho trẻ? 12 cách giúp trẻ xây dựng hệ miễn dịch khỏe mạnh",
+      "file": "articles/how-to-support-your-childs-immune-system.md",
+      "version": 1,
+      "ageMinMonths": 0,
+      "ageMaxMonths": 144,
+      "createdAt": "2026-11-24",
+      "topics": ["hanh-vi","cham-soc-tre"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
+    {
       "id": "why-do-children-frequently-have-abdominal-pain",
       "title": "Vì sao trẻ thường xuyên đau bụng? Nguyên nhân, cách xử lý và dấu hiệu cần đi khám",
       "file": "articles/why-do-children-frequently-have-abdominal-pain.md",
