@@ -1,6 +1,18 @@
 {
   "schemaVersion": 1,
   "articles": [
+       {
+      "id": "how-to-support-your-childs-immune-system",
+      "title": "How to Support Your Child's Immune System: 12 Ways to Build Healthy Immune Function",
+      "file": "articles/how-to-support-your-childs-immune-system.md",
+      "version": 1,
+      "ageMinMonths": 0,
+      "ageMaxMonths": 144,
+      "createdAt": "2026-11-24",
+      "topics": ["hanh-vi","cham-soc-tre"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
     {
       "id": "why-do-children-frequently-have-abdominal-pain",
       "title": "Why Do Children Frequently Have Abdominal Pain? Causes, Home Care, and Warning Signs",
