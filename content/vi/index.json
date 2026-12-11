@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "articles": [
     {
+      "id": "how-many-eggs-should-children-eat-per-week",
+      "title": "Trẻ nên ăn bao nhiêu trứng mỗi tuần? Hướng dẫn bổ sung trứng theo từng độ tuổi",
+      "file": "articles/how-many-eggs-should-children-eat-per-week.md",
+      "version": 1,
+      "ageMinMonths": 6,
+      "ageMaxMonths": 144,
+      "createdAt": "2026-11-25",
+      "topics": ["dinh-duong","cham-soc-tre"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
+    {
       "id": "what-games-help-children-develop-intelligence",
       "title": "Những trò chơi nào giúp trẻ phát triển trí tuệ? 30 trò chơi phù hợp theo từng độ tuổi",
       "file": "articles/what-games-help-children-develop-intelligence.md",
