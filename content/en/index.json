@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "articles": [
     {
+      "id": "how-to-spend-quality-time-with-your-child-when-busy",
+      "title": "How to Spend Quality Time With Your Child When You Are Busy: 15 Practical Ways to Connect Every Day",
+      "file": "articles/how-to-spend-quality-time-with-your-child-when-busy.md",
+      "version": 1,
+      "ageMinMonths": 0,
+      "ageMaxMonths": 144,
+      "createdAt": "2026-11-26",
+      "topics": ["hanh-vi","cham-soc-tre"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
+    {
       "id": "how-many-eggs-should-children-eat-per-week",
       "title": "How Many Eggs Should Children Eat Per Week? An Age-by-Age Nutrition Guide",
       "file": "articles/how-many-eggs-should-children-eat-per-week.md",
