@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "articles": [
     {
+      "id": "what-games-help-children-develop-intelligence",
+      "title": "Những trò chơi nào giúp trẻ phát triển trí tuệ? 30 trò chơi phù hợp theo từng độ tuổi",
+      "file": "articles/what-games-help-children-develop-intelligence.md",
+      "version": 1,
+      "ageMinMonths": 4,
+      "ageMaxMonths": 144,
+      "createdAt": "2026-11-25",
+      "topics": ["giao-duc","cham-soc-tre"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
+    {
       "id": "what-are-the-signs-of-nutrient-deficiency-in-children",
       "title": "Trẻ thiếu chất có những biểu hiện gì? Dấu hiệu nhận biết và cách bổ sung dinh dưỡng phù hợp",
       "file": "articles/what-are-the-signs-of-nutrient-deficiency-in-children.md",
