@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "articles": [
     {
+      "id": "how-to-spend-quality-time-with-your-child-when-busy",
+      "title": "Làm sao để dành thời gian chất lượng cho con khi bận rộn? 15 cách giúp cha mẹ kết nối với trẻ mỗi ngày",
+      "file": "articles/how-to-spend-quality-time-with-your-child-when-busy.md",
+      "version": 1,
+      "ageMinMonths": 0,
+      "ageMaxMonths": 144,
+      "createdAt": "2026-11-26",
+      "topics": ["hanh-vi","cham-soc-tre"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
+    {
       "id": "how-many-eggs-should-children-eat-per-week",
       "title": "Trẻ nên ăn bao nhiêu trứng mỗi tuần? Hướng dẫn bổ sung trứng theo từng độ tuổi",
       "file": "articles/how-many-eggs-should-children-eat-per-week.md",
