@@ -1,6 +1,18 @@
 {
   "schemaVersion": 1,
   "articles": [
+     {
+      "id": "how-to-develop-language-skills-in-children",
+      "title": "How to Develop Language Skills in Children: 15 Practical Ways to Improve Communication",
+      "file": "articles/how-to-develop-language-skills-in-children.md",
+      "version": 1,
+      "ageMinMonths": 0,
+      "ageMaxMonths": 132,
+      "createdAt": "2026-11-26",
+      "topics": ["hanh-vi","cham-soc-tre"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
     {
       "id": "how-to-spend-quality-time-with-your-child-when-busy",
       "title": "How to Spend Quality Time With Your Child When You Are Busy: 15 Practical Ways to Connect Every Day",
