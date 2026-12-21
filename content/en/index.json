@@ -1,6 +1,18 @@
 {
   "schemaVersion": 1,
   "articles": [
+    {
+      "id": "what-to-do-when-your-child-gets-hurt-feelings-easily",
+      "title": "What to Do When Your Child Gets Hurt Feelings Easily: Causes and Ways to Build Emotional Resilience",
+      "file": "articles/what-to-do-when-your-child-gets-hurt-feelings-easily.md",
+      "version": 1,
+      "ageMinMonths": 12,
+      "ageMaxMonths": 132,
+      "createdAt": "2026-11-27",
+      "topics": ["hanh-vi","cham-soc-tre"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
      {
       "id": "should-children-learn-english-from-an-early-age",
       "title": "Should Children Learn English from an Early Age? Benefits, Suitable Ages, and Effective Learning Methods",
