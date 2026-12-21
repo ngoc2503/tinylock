@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "articles": [
     {
+      "id": "what-to-do-when-your-child-gets-hurt-feelings-easily",
+      "title": "Làm gì khi trẻ dễ tủi thân? Nguyên nhân và cách giúp trẻ phát triển cảm xúc lành mạnh",
+      "file": "articles/what-to-do-when-your-child-gets-hurt-feelings-easily.md",
+      "version": 1,
+      "ageMinMonths": 12,
+      "ageMaxMonths": 132,
+      "createdAt": "2026-11-27",
+      "topics": ["hanh-vi","cham-soc-tre"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
+    {
       "id": "should-children-learn-english-from-an-early-age",
       "title": "Có nên cho trẻ học tiếng Anh từ sớm không? Lợi ích, độ tuổi và phương pháp học phù hợp",
       "file": "articles/should-children-learn-english-from-an-early-age.md",
