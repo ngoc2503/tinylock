@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "articles": [
      {
+      "id": "should-children-learn-english-from-an-early-age",
+      "title": "Should Children Learn English from an Early Age? Benefits, Suitable Ages, and Effective Learning Methods",
+      "file": "articles/should-children-learn-english-from-an-early-age.md",
+      "version": 1,
+      "ageMinMonths": 24,
+      "ageMaxMonths": 96,
+      "createdAt": "2026-11-27",
+      "topics": ["hanh-vi","cham-soc-tre"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
+     {
       "id": "how-to-develop-language-skills-in-children",
       "title": "How to Develop Language Skills in Children: 15 Practical Ways to Improve Communication",
       "file": "articles/how-to-develop-language-skills-in-children.md",
