@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "articles": [
     {
+      "id": "should-children-learn-english-from-an-early-age",
+      "title": "Có nên cho trẻ học tiếng Anh từ sớm không? Lợi ích, độ tuổi và phương pháp học phù hợp",
+      "file": "articles/should-children-learn-english-from-an-early-age.md",
+      "version": 1,
+      "ageMinMonths": 24,
+      "ageMaxMonths": 96,
+      "createdAt": "2026-11-27",
+      "topics": ["hanh-vi","cham-soc-tre"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
+    {
       "id": "how-to-develop-language-skills-in-children",
       "title": "Làm sao để phát triển ngôn ngữ cho trẻ? 15 phương pháp giúp trẻ giao tiếp và diễn đạt tốt hơn",
       "file": "articles/how-to-develop-language-skills-in-children.md",
