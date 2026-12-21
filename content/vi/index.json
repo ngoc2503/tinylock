@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "articles": [
     {
+      "id": "how-to-develop-language-skills-in-children",
+      "title": "Làm sao để phát triển ngôn ngữ cho trẻ? 15 phương pháp giúp trẻ giao tiếp và diễn đạt tốt hơn",
+      "file": "articles/how-to-develop-language-skills-in-children.md",
+      "version": 1,
+      "ageMinMonths": 0,
+      "ageMaxMonths": 132,
+      "createdAt": "2026-11-26",
+      "topics": ["hanh-vi","cham-soc-tre"],
+      "sourceOrg": "",
+      "sourceUrl": ""
+    },
+    {
       "id": "how-to-spend-quality-time-with-your-child-when-busy",
       "title": "Làm sao để dành thời gian chất lượng cho con khi bận rộn? 15 cách giúp cha mẹ kết nối với trẻ mỗi ngày",
       "file": "articles/how-to-spend-quality-time-with-your-child-when-busy.md",
